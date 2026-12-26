@@ -5,4 +5,5 @@ Birb is scared of high audios but listens to all his sweet music in his headphon
 <img width="893" height="495" alt="image" src="https://github.com/user-attachments/assets/1edff38c-aff1-46e2-af51-1ceec7ff3dc1" />
 
 
-![Uploading image.png…]()
+<img width="895" height="496" alt="image" src="https://github.com/user-attachments/assets/7056f746-8fb5-4763-a31f-fb4a65a9702c" />
+
