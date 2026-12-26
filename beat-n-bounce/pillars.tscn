@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://16ny4vqv3b55"]
+
+[ext_resource type="Script" uid="uid://bpalodqhtymgb" path="res://scripts/pillars.gd" id="1_83c6q"]
+[ext_resource type="Texture2D" uid="uid://b80x6pdr5px3e" path="res://beep bop.png" id="2_mmahv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h2yge"]
+size = Vector2(64, 400)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mmahv"]
+size = Vector2(10, 200)
+
+[node name="Pillars" type="Node2D" unique_id=1162708962]
+script = ExtResource("1_83c6q")
+
+[node name="Topilars" type="StaticBody2D" parent="." unique_id=1775897314]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Topilars" unique_id=1754977901]
+position = Vector2(0, -310)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="Sprite2D" type="Sprite2D" parent="Topilars/CollisionShape2D" unique_id=270621300]
+position = Vector2(0, 310)
+texture = ExtResource("2_mmahv")
+offset = Vector2(0, 310)
+
+[node name="bottopilars" type="StaticBody2D" parent="." unique_id=1769050424]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="bottopilars" unique_id=598657459]
+position = Vector2(0, 310)
+shape = SubResource("RectangleShape2D_h2yge")
+
+[node name="Sprite2D" type="Sprite2D" parent="bottopilars/CollisionShape2D" unique_id=81517443]
+position = Vector2(1, -308)
+texture = ExtResource("2_mmahv")
+offset = Vector2(0, -310)
+flip_v = true
+
+[node name="ScoreZone" type="Area2D" parent="." unique_id=1568595636]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=1045972372]
+shape = SubResource("RectangleShape2D_mmahv")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_scorezone_body_entered"]
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]
