@@ -7,3 +7,7 @@ Birb is scared of high audios but listens to all his sweet music in his headphon
 
 <img width="895" height="496" alt="image" src="https://github.com/user-attachments/assets/7056f746-8fb5-4763-a31f-fb4a65a9702c" />
 
+Creds for the bg: Iryna Palmina 
+original bg:
+
+<img width="1024" height="548" alt="download" src="https://github.com/user-attachments/assets/dac7ef6b-0c41-43ec-86e0-727d5a1fcece" />
