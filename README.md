@@ -9,7 +9,7 @@ Birb is scared of high audios but listens to all his sweet music in his headphon
 
 
 
-#Creds for the bg: Iryna Palmina 
+# Creds for the bg: Iryna Palmina 
 
 
 
